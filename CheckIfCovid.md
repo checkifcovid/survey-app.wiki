@@ -6,8 +6,8 @@ The survey app is the ReactJS (NextJS) application that powers http://checkifcov
 
 ## How to Collaborate
 We understand that there are plenty of assessment tools and similar solutions to the idea. We don't see this as a competition and we'd like to call these products to unify and store data in a single location and open it so it can be used by relevant authorities. That's why we designed the system to have an API for such integration. You can either:
-a. Continue building your own product but share the data through our API
-b. Contribute directly into this product
+1. Continue building your own product but share the data through our API
+1. Contribute directly into this product
 
 ## Get started
 1. Join our slack channel at https://checkifcovid.slack.com
