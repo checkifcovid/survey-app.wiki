@@ -1,0 +1,14 @@
+# Welcome!
+If you are interested on contributing to this project, this contains all the information you need to get started contributing to the Survey Application
+
+## What is the Survey Application
+The survey app is the ReactJS (NextJS) application that powers http://checkifcovid.com. The main purpose of this app is provide an interface for users to complete a survey in order to check their probability based on symptoms and location. The input is then sent over to the [CheckIfCovid API](https://github.com/checkifcovid/api-app/wiki) which stores the data and returns the probability.
+
+## How to collaborate
+We understand that there are plenty of assessment tools and similar solutions to the idea. We don't see this as a competition and we'd like to call these products to unify and store data in a single location and open it so it can be used by relevant authorities. That's why we designed the system to have an API for such integration.
+
+## How to Contribute
+1. Join our slack channel at https://checkifcovid.slack.com
+2. Let one of the members there know that you are interested
+3. Get access to the github repo
+4. Pick up any existing tickets in the issues or report one
