@@ -10,7 +10,13 @@ We understand that there are plenty of assessment tools and similar solutions to
 1. Contribute directly into this product
 
 ## Get started
+This documentation is mainly to get contributors helping on the survey app. Skills required are generally Frontend, React, NextJS, Material UI stack.
 1. Join our slack channel at https://checkifcovid.slack.com
 2. Let one of the members there know that you are interested
 3. Get access to the github repo
 4. Pick up any existing tickets in the issues or report one
+
+## Other Teams
+We have other areas which we need help on:
+- API App - https://github.com/checkifcovid/api-app/wiki
+- Data Science
